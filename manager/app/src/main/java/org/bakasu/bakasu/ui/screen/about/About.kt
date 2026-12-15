@@ -162,7 +162,7 @@ fun AboutScreen() {
                             icon = Icons.TwoTone.Code,
                             title = stringResource(R.string.get_source_code),
                             description = stringResource(R.string.get_source_code_detail),
-                            onClick = { uriHandler.openUri("https://github.com/Baka-SU/BakaSU") },
+                            onClick = { uriHandler.openUri("https://github.com/MrGadget84/MySukiSU") },
                         )
                     }
                     item {
@@ -170,7 +170,7 @@ fun AboutScreen() {
                             icon = Icons.TwoTone.Group,
                             title = stringResource(R.string.join_telegram_group),
                             description = stringResource(R.string.join_telegram_group_detail),
-                            onClick = { uriHandler.openUri("https://t.me/BakaSU_Grp") },
+                            onClick = { uriHandler.openUri("https://t.me/WKP_Discussion") },
                         )
                     }
                     item {
