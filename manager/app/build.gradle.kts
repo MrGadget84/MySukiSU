@@ -186,7 +186,7 @@ baselineProfile {
 
 base {
     archivesName.set(
-        "BakaSU_${managerVersionName}_$managerVersionCode",
+        "MySukiSU_${managerVersionName}_$managerVersionCode",
     )
 }
 

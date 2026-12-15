@@ -688,8 +688,8 @@ class KsuCliRepository(context: Context) {
     fun getZygiskImplement(): String {
         val zygiskModuleIds = listOf(
             "zygisksu",
-            "rezygisk"
-            "zygiskultra",
+            "rezygisk",
+            "zygiskultra"
         )
 
         for (moduleId in zygiskModuleIds) {
